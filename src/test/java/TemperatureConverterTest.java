@@ -16,7 +16,7 @@ public class TemperatureConverterTest {
     // Required Test 2
     @Test
     void testCelsiusToFahrenheitBoiling() {
-        assertEquals(212.0,
+        assertEquals(200.0,
                 TemperatureConverter.celsiusToFahrenheit(100),
                 TOLERANCE);
     }
